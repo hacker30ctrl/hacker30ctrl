@@ -1,12 +1,22 @@
-- 👋 Hi, I’m Ashwin Sinha
-- 👀 I’m interested in backend development
-- 🌱 I’m currently learning java
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+# 👋 Hi, I'm Ashwin Sinha
 
-<!---
-hacker30ctrl/hacker30ctrl is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+💻 BCA Student | Aspiring Java Backend Developer
+
+-  I'm interested in **Backend Development, Java, and Software Engineering**.
+-  I'm currently learning **Java, Spring Boot, Hibernate, and SQL**.
+-  I'm looking to collaborate on **Java-based projects and backend development**.
+-  How to reach me: [LinkedIn](https://www.linkedin.com/in/ashwin-sinha-184264300/)
+-  Pronouns: He/Him
+-  Fun fact: I enjoy turning ideas into practical software solutions!
+
+### 🛠️ Technologies & Tools
+- **Languages:** Java, JavaScript, Python, SQL
+- **Backend:** Spring Boot, Hibernate, JDBC
+- **Database:** MySQL
+- **Tools:** Git, GitHub, VS Code, Eclipse
+
+### 🎯 Current Goal
+Building real-world backend projects, strengthening my DSA skills, and growing as a Java developer.
+
+### 🤝 Let's Connect!
+I'm always open to learning, collaboration, and connecting with fellow developers.
